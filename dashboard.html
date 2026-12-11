@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | dect_logo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <h2>dect_logo<span>.</span></h2>
+    <button id="logoutButton">Logout</button>
+</header>
+
+<main class="auth-container">
+    <section class="auth-card">
+        <h1>Welcome to dect_logo</h1>
+        <p id="welcomeMessage">Loading your account...</p>
+
+        <div class="feature">
+            <h3>Your Account</h3>
+            <p id="userEmail"></p>
+            <p id="userId"></p>
+        </div>
+
+        <div class="feature">
+            <h3>Reference Logo Database</h3>
+            <p>Manage original brand logos and search your reference collection.</p>
+            <a href="reference-logos.html">Open Reference Database</a>
+        </div>
+
+        <div class="feature">
+            <h3>AI-Assisted Logo Detection</h3>
+            <p>
+                Compare uploaded logos with saved reference brands
+                and view possible visual similarities.
+            </p>
+            <a href="detect.html">Open Logo Detection</a>
+        </div>
+        
+        <div class="feature">
+            <h3>Detection History</h3>
+            <p>Review previous scans, open individual reports, and manage your history.</p>
+            <a href="history.html">View Detection History</a>
+        </div>
+
+    </section>
+</main>
+
+<script src="dashboard.js"></script>
+</body>
+</html>

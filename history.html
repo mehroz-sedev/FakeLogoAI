@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detection History | dect_logo</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="history.js" defer></script>
+</head>
+<body>
+    <header class="topbar">
+        <a class="brand" href="dashboard.html">dect_logo</a>
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="detect.html">Detect Logo</a>
+            <a href="history.html">History</a>
+            <button id="logoutBtn" class="secondary-btn">Logout</button>
+        </nav>
+    </header>
+
+    <main class="history-container">
+        <section class="history-heading">
+            <div>
+                <p class="eyebrow">YOUR ACTIVITY</p>
+                <h1>Detection History</h1>
+                <p>Review your previous logo similarity checks and reports.</p>
+            </div>
+
+            <button id="clearHistoryBtn" class="danger-btn">
+                Clear All History
+            </button>
+        </section>
+
+        <section class="history-stats">
+            <div class="history-stat-card">
+                <span>Total scans</span>
+                <strong id="totalScans">0</strong>
+            </div>
+        </section>
+
+        <p id="historyMessage" class="status-message" aria-live="polite">
+            Loading your history...
+        </p>
+
+        <section id="historyList" class="history-list"></section>
+    </main>
+</body>
+</html>

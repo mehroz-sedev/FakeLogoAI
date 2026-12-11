@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Logo Detection | dect_logo</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+    <h2>dect_logo<span>.</span></h2>
+    <a href="dashboard.html">Dashboard</a>
+</header>
+
+<main class="detect-container">
+
+    <section class="detect-heading">
+        <p class="eyebrow">LOGO VERIFICATION</p>
+        <h1>Check Logo Similarities</h1>
+        <p>
+            Upload a logo to compare it against your
+            reference-logo database.
+        </p>
+    </section>
+
+    <section class="detect-panel">
+
+        <form id="detectForm">
+
+            <label for="logoFile">Upload your logo</label>
+
+            <input
+                id="logoFile"
+                type="file"
+                accept=".png,.jpg,.jpeg,.webp,image/png,image/jpeg,image/webp"
+                required
+            >
+
+            <p class="help-text">
+                PNG, JPG or WEBP. Maximum size: 8 MB.
+            </p>
+
+            <div id="previewContainer" hidden>
+                <img id="previewImage" alt="Uploaded logo preview">
+                <p id="previewName"></p>
+            </div>
+
+            <button id="detectButton" type="submit">
+                Analyze Logo
+            </button>
+
+        </form>
+
+        <p id="detectMessage" role="status"></p>
+
+    </section>
+
+    <section id="resultSection" class="detect-panel" hidden>
+
+        <h2>Analysis Results</h2>
+
+        <div id="summaryResult"></div>
+
+        <h3>Closest Reference Matches</h3>
+
+        <div id="matchesGrid" class="logo-grid"></div>
+
+        <p id="disclaimer" class="help-text"></p>
+
+    </section>
+
+</main>
+
+<script src="detect.js"></script>
+
+</body>
+</html>

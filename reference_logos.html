@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Reference Logo Database | dect_logo</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+    <h2>dect_logo<span>.</span></h2>
+    <a href="dashboard.html">Dashboard</a>
+</header>
+
+<main class="reference-container">
+
+    <section class="reference-heading">
+        <p class="eyebrow">BRAND PROTECTION</p>
+        <h1>Reference Logo Database</h1>
+        <p>Manage and search original brand-logo references.</p>
+    </section>
+
+    <section class="reference-panel" id="uploadPanel">
+
+        <h2>Add Reference Logo</h2>
+
+        <form id="logoForm">
+
+            <label for="brandName">Brand Name</label>
+            <input
+                id="brandName"
+                type="text"
+                minlength="2"
+                maxlength="150"
+                required
+                placeholder="Example: Example Brand"
+            >
+
+            <label for="category">Category</label>
+            <input
+                id="category"
+                type="text"
+                maxlength="100"
+                placeholder="Example: Technology"
+            >
+
+            <label for="description">Description</label>
+            <textarea
+                id="description"
+                maxlength="1000"
+                placeholder="Optional brand/logo description"
+            ></textarea>
+
+            <label for="logoFile">Reference Image</label>
+            <input
+                id="logoFile"
+                type="file"
+                accept=".png,.jpg,.jpeg,.webp,image/png,image/jpeg,image/webp"
+                required
+            >
+
+            <p class="help-text">
+                PNG, JPG or WEBP. Maximum size: 8 MB.
+            </p>
+
+            <button type="submit">Upload Reference Logo</button>
+
+        </form>
+
+        <p id="uploadMessage" role="status"></p>
+
+    </section>
+
+    <section class="reference-panel">
+
+        <h2>Search Reference Logos</h2>
+
+        <div class="search-row">
+            <input
+                id="searchInput"
+                type="search"
+                placeholder="Search by brand name..."
+            >
+
+            <button id="searchButton" type="button">
+                Search
+            </button>
+        </div>
+
+        <p id="resultCount"></p>
+
+        <div id="logoGrid" class="logo-grid"></div>
+
+        <p id="listMessage" role="status"></p>
+
+    </section>
+
+</main>
+
+<script src="reference-logos.js"></script>
+
+</body>
+</html>

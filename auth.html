@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account | dect_logo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <h2>dect_logo<span>.</span></h2>
+    <a href="index.html">Home</a>
+</header>
+
+<main class="auth-container">
+    <section class="auth-card">
+        <h1 id="formTitle">Create your account</h1>
+        <p id="formDescription">Join dect_logo to protect your brand.</p>
+
+        <form id="registerForm">
+            <label>Username</label>
+            <input id="username" type="text"
+                   minlength="3" maxlength="50" required>
+
+            <label>Email</label>
+            <input id="registerEmail" type="email" required>
+
+            <label>Password</label>
+            <input id="registerPassword" type="password"
+                   minlength="8" maxlength="128" required>
+
+            <button type="submit">Create Account</button>
+        </form>
+
+        <form id="loginForm" hidden>
+            <label>Email</label>
+            <input id="loginEmail" type="email" required>
+
+            <label>Password</label>
+            <input id="loginPassword" type="password" required>
+
+            <button type="submit">Login</button>
+        </form>
+
+        <p id="message" role="status"></p>
+
+        <p class="switch-text">
+            <span id="switchLabel">Already have an account?</span>
+            <button type="button" class="link-button" id="switchButton">
+                Login
+            </button>
+        </p>
+    </section>
+</main>
+
+<script src="auth.js"></script>
+</body>
+</html>

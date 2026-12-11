@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detection Report | dect_logo</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="report.js" defer></script>
+</head>
+<body>
+    <header class="topbar">
+        <a class="brand" href="dashboard.html">dect_logo</a>
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="detect.html">Detect Logo</a>
+            <a href="history.html">History</a>
+            <button id="logoutBtn" class="secondary-btn">Logout</button>
+        </nav>
+    </header>
+
+    <main class="report-container">
+        <a href="history.html" class="back-link">← Back to History</a>
+
+        <h1>Detection Report</h1>
+        <p id="reportMessage" aria-live="polite">Loading report...</p>
+
+        <section id="reportContent" class="report-panel" hidden>
+            <div class="report-image-area">
+                <img id="reportImage" alt="Logo submitted for analysis">
+            </div>
+
+            <div class="report-details">
+                <h2 id="reportFileName"></h2>
+
+                <div class="report-grid">
+                    <div>
+                        <span>Detection ID</span>
+                        <strong id="reportId"></strong>
+                    </div>
+                    <div>
+                        <span>Similarity Score</span>
+                        <strong id="reportScore"></strong>
+                    </div>
+                    <div>
+                        <span>Closest Brand</span>
+                        <strong id="reportBrand"></strong>
+                    </div>
+                    <div>
+                        <span>Result Status</span>
+                        <strong id="reportStatus"></strong>
+                    </div>
+                    <div>
+                        <span>Date</span>
+                        <strong id="reportDate"></strong>
+                    </div>
+                </div>
+
+                <div class="report-disclaimer">
+                    <h3>Important information</h3>
+                    <p id="reportText"></p>
+                    <p>
+                        A visual similarity score is not proof of
+                        counterfeiting, trademark infringement, or ownership.
+                        Results should be reviewed by a human.
+                    </p>
+                </div>
+
+                <button id="deleteReportBtn" class="danger-btn">
+                    Delete This Report
+                </button>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
